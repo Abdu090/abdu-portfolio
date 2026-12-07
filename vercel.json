@@ -1,1 +1,12 @@
-{ "cleanUrls": true, "trailingSlash": false }
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "abdu-portfolio-ten.vercel.app" }],
+      "destination": "https://abduibrahim.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
