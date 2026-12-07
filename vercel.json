@@ -3,9 +3,9 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "abdu-portfolio-ten.vercel.app" }],
-      "destination": "https://abduibrahim.vercel.app/:path*",
+      "destination": "https://abduibrahim.vercel.app/$1",
       "permanent": true
     }
   ]
